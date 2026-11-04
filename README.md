@@ -30,6 +30,7 @@ Features
 •	Versioning  
 •	Lifecycle Management  
 •	Encryption 
+
   <img width="576" height="431" alt="image" src="https://github.com/user-attachments/assets/0ece0dde-80ec-4a65-b86d-627373769420" />
 
 Part A – Creating an Amazon S3 Bucket 
@@ -42,7 +43,9 @@ Log in using the following method:
 •	Enter the registered email address.  • 	Enter the AWS password.  
 •	Complete the verification process.  
 Output 
+
 <img width="938" height="527" alt="image" src="https://github.com/user-attachments/assets/b35bc278-7878-47f9-8bf1-4e2aab9c28cb" />
+
 Step 3 
 Type S3 in the search box. 
  
@@ -150,6 +153,7 @@ Execute the following command: echo "Hello AWS"
 Output 
  
 Hello AWS 
+
 <img width="938" height="527" alt="image" src="https://github.com/user-attachments/assets/340ae1a0-ace1-4c77-ac68-b1b6afb2de31" />
 
 Stopping the EC2 Instance 

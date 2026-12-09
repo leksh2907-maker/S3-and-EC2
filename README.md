@@ -1,11 +1,11 @@
 # CLOUD-STORAGE-CREATION-S3-AND-LAUNCHING-AN-EC2-INSTANCE-IN-AWS-
-#Name: Lekshmeendhra S
-#Reg no:212225040198
-#Experiment No. 2 CLOUD STORAGE CREATION (S3) AND LAUNCHING AN EC2 INSTANCE IN 
+# Name: Lekshmeendhra S
+# Reg no:212225040198
+# Experiment No. 2 CLOUD STORAGE CREATION (S3) AND LAUNCHING AN EC2 INSTANCE IN 
 AWS 
-#Aim 
+# Aim 
 To create an Amazon S3(Simple Storage Service) bucket for cloud storage and launch a virtual machine using Amazon EC2 (Elastic Compute Cloud) in the AWS Management Console. 
-#Objectives 
+# Objectives 
 After completing this experiment, students will be able to: 
 •	Understand AWS Cloud Storage (Amazon S3).  
 •	Create and manage S3 buckets.  
@@ -13,16 +13,16 @@ After completing this experiment, students will be able to:
 •	Launch an EC2 virtual server.  
 •	Connect to an EC2 instance.  
 •	Understand cloud computing infrastructure services.  
-#Software Requirements 
+# Software Requirements 
 •	Laptop/Desktop  
 •	Internet Connection  
 •	AWS Academy Learner Account / AWS Free Tier Account  
 •	Modern Web Browser (Chrome/Edge)  
  
-#Theory 
+# Theory 
 Amazon S3 (Simple Storage Service) 
 Amazon S3 is an object storage service provided by AWS that stores unlimited amounts of data with high durability and availability. 
-#Features 
+# Features 
 •	Unlimited Storage  
 •	99.999999999% (11 9's) durability  
 •	High Availability  
@@ -33,7 +33,7 @@ Amazon S3 is an object storage service provided by AWS that stores unlimited amo
 
   <img width="576" height="431" alt="image" src="https://github.com/user-attachments/assets/0ece0dde-80ec-4a65-b86d-627373769420" />
 
-Part A – Creating an Amazon S3 Bucket 
+# Part A – Creating an Amazon S3 Bucket 
 Step 1 
 Open the AWS console. 
 URL: https://aws.amazon.com/console/ 
@@ -42,7 +42,7 @@ Log in using the following method:
 •	Click Sign in using root user email.  
 •	Enter the registered email address.  • 	Enter the AWS password.  
 •	Complete the verification process.  
-Output 
+# Output 
 
 <img width="938" height="527" alt="image" src="https://github.com/user-attachments/assets/b35bc278-7878-47f9-8bf1-4e2aab9c28cb" />
 
@@ -82,7 +82,7 @@ student-cloud-storage-001
 
  <img width="940" height="530" alt="image" src="https://github.com/user-attachments/assets/8529697a-038e-4e6a-ab88-4faeb9d95393" />
 
-Part B – Launching an Amazon EC2 Instance 
+# Part B – Launching an Amazon EC2 Instance 
 Step 1 
 Type EC2 in the AWS search bar. 
 Step 2 
@@ -150,7 +150,7 @@ Click Connect.
 Step 6 
 Execute the following command: echo "Hello AWS" 
  
-Output 
+# Output 
  
 Hello AWS 
 
@@ -179,11 +179,11 @@ Stopping
    ↓ 
 Stopped 
  
-Logging Out of AWS 
+# Logging Out of AWS 
 1.	Click the profile icon in the upper-right corner.  
 2.	Select Sign out.  
  
-Result 
+# Result 
 The Amazon S3 bucket was created successfully, files were uploaded, an EC2 instance was launched, and the virtual machine was connected successfully. 
  
  
